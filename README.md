@@ -25,6 +25,17 @@ The project demonstrates the practical implementation of fundamental C programmi
 - **At-Risk Identification:** Identify students with critical academic performance.
 - **Data Persistence:** Store and retrieve student records using binary file handling.
 
+## 📸 Application Screenshots
+
+### Main Menu
+<img width="1171" height="553" alt="image" src="https://github.com/user-attachments/assets/16704457-da25-4835-95e9-7a60933096c2" />
+
+### Student Report
+<img width="662" height="415" alt="image" src="https://github.com/user-attachments/assets/a689a153-07c7-4da3-a55d-6c442398b514" />
+
+### Performance Insights Dashboard
+<img width="622" height="706" alt="image" src="https://github.com/user-attachments/assets/4811c94e-c9fe-46d6-aa13-a12a9d17c281" />
+
 ## ⚙️ How It Works
 
 The application follows a simple workflow:
